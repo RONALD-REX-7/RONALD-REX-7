@@ -35,6 +35,21 @@ ECE undergraduate at **S.A. Engineering College, Chennai**, focused on **embedde
 
 ---
 
+## ◈ LIVE ENGINEERING PORTFOLIO
+
+**[ronaldrex-portfolio.pages.dev ↗](https://ronaldrex-portfolio.pages.dev/)**　·　**[Source Repository (My-Portfolio) ↗](https://github.com/RONALD-REX-7/My-Portfolio)**
+
+Built with Astro, TypeScript, Tailwind CSS, and Three.js / WebGL — featuring deep architectural case studies, interactive hardware/telemetry documentation, and verified certification & project records:
+
+| CASE STUDY | SYSTEM | DEEP DIVE |
+|:--|:--|:--|
+| **MineGuard · SIH26025** | Edge-intelligence mine subsidence monitoring (ESP32-S3, LoRa / IN865, TinyML) | [Case Study ↗](https://ronaldrex-portfolio.pages.dev/projects/sih26025/) |
+| **LumaGuard** | Context-aware proximity & flame hazard guard (ATmega328P, Embedded C/C++) | [Case Study ↗](https://ronaldrex-portfolio.pages.dev/projects/lumaguard/) |
+| **QUARTZSENTRY** | Sub-millisecond anomaly-detection pipeline for IIoT telemetry | [Case Study ↗](https://ronaldrex-portfolio.pages.dev/projects/quartzsentry/) |
+| **EmbeddedLab OS** | Browser-based virtual laboratory for GPIO, PWM, ADC & UART | [Case Study ↗](https://ronaldrex-portfolio.pages.dev/projects/embeddedlab-os/) |
+
+---
+
 ## ◈ SELECTED BUILDS
 
 Four engineering problems. Four different levels of implementation. The maturity labels are intentional: a software simulation is not a physical controller, synthetic telemetry is not field data, and a prototype is not a certified safety system.
